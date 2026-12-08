@@ -1,0 +1,6 @@
+{
+  "name": "DomGL Cloth",
+  "description": "An infinite carousel of simulated WebGPU cloth posters on a single canvas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
